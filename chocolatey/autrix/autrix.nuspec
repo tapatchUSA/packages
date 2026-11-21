@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
     <id>autrix</id>
-    <version>1.0.9</version>
+    <version>1.0.10</version>
     <packageSourceUrl>https://github.com/tapatchUSA/packages/tree/main/chocolatey/autrix</packageSourceUrl>
     <owners>TAPATCH</owners>
     <title>Autrix</title>
@@ -19,7 +19,7 @@
 Autrix is a clean, capable automation tool for Windows. Record mouse clicks, key presses, delays, text input, mouse moves, and timed hold actions — then replay them on a hotkey from any window. The recorder now captures input exactly: button and key holds, click-and-drags, and keys held down across other actions are all reproduced with millisecond timing — set it up right and it can run a full game parkour sequence on its own. Save multiple profiles, edit actions inline, tune recording precision per-session, customize the always-on-top status popup, and push click rates past 1000 CPS.
 
 ## Features
-- **Auto-clicker** - 1000+ CPS at TIME_CRITICAL priority. Configurable interval, L/R/M button, fixed-point or follow-cursor target, optional repeat count, instant Start/Stop hotkey.
+- **Auto-clicker** - 1000+ CPS at TIME_CRITICAL priority. Configurable interval, L/R/M button, click or hold down, fixed-point or follow-cursor target, optional repeat count, instant Start/Stop hotkey.
 - **Macro recorder** - Captures every mouse move, click, keypress with sub-ms-rounded timing. Append-or-replace toggle keeps long sessions building across multiple takes.
 - **Exact capture** - Records every press AND release — hold a button and drag, or hold a key while turning and jumping, and it replays exactly as you did it, to the millisecond. Set it up right and it can run a full game parkour route. Held inputs auto-release on Stop so nothing sticks.
 - **Recording precision** - Precise / Basic / Least / Custom — pick how much micro-detail to keep. Precise keeps every move + 1 ms timing for frame-tight sequences; Custom exposes min-move distance, drop-wait threshold, and wait-round granularity.
@@ -37,8 +37,9 @@ Autrix is a clean, capable automation tool for Windows. Record mouse clicks, key
 - Available in 10 languages: English, Chinese (Simplified), Russian, Spanish, Portuguese, German, Japanese, French, Polish and Korean.
 - The Terms of Service are shown on first launch and must be accepted to use the app.
 </description>
-    <releaseNotes>- Now opens in virtual machines, Remote Desktop and on PCs without a graphics driver: it switches to Direct3D 12 when OpenGL doesn't work
-- If the window still can't open, a message says why instead of the app closing without a word
+    <releaseNotes>- New Click type on the Auto Clicker page: Hold down keeps the mouse button pressed until you stop it, or for a time you set, then lets go and holds again
+- Press length for normal clicks: keeps the button down a few milliseconds for games that miss instant clicks (0 = instant, as before)
+- Hold down never presses on Autrix itself: it waits until you click into your game, lets go while the cursor is on Autrix, and always lets go when it stops or closes
 
 Full changelog: https://tapatch.com/tools/autrix/</releaseNotes>
   </metadata>
