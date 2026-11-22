@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
     <id>autrix</id>
-    <version>1.0.10</version>
+    <version>1.0.11</version>
     <packageSourceUrl>https://github.com/tapatchUSA/packages/tree/main/chocolatey/autrix</packageSourceUrl>
     <owners>TAPATCH</owners>
     <title>Autrix</title>
@@ -37,9 +37,7 @@ Autrix is a clean, capable automation tool for Windows. Record mouse clicks, key
 - Available in 10 languages: English, Chinese (Simplified), Russian, Spanish, Portuguese, German, Japanese, French, Polish and Korean.
 - The Terms of Service are shown on first launch and must be accepted to use the app.
 </description>
-    <releaseNotes>- New Click type on the Auto Clicker page: Hold down keeps the mouse button pressed until you stop it, or for a time you set, then lets go and holds again
-- Press length for normal clicks: keeps the button down a few milliseconds for games that miss instant clicks (0 = instant, as before)
-- Hold down never presses on Autrix itself: it waits until you click into your game, lets go while the cursor is on Autrix, and always lets go when it stops or closes
+    <releaseNotes>- New Start minimized setting: Autrix opens minimized and your hotkeys work right away. With the system tray on, it opens in the tray
 
 Full changelog: https://tapatch.com/tools/autrix/</releaseNotes>
   </metadata>
