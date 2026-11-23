@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
     <id>autrix</id>
-    <version>1.0.11</version>
+    <version>1.1.1</version>
     <packageSourceUrl>https://github.com/tapatchUSA/packages/tree/main/chocolatey/autrix</packageSourceUrl>
     <owners>TAPATCH</owners>
     <title>Autrix</title>
@@ -37,7 +37,8 @@ Autrix is a clean, capable automation tool for Windows. Record mouse clicks, key
 - Available in 10 languages: English, Chinese (Simplified), Russian, Spanish, Portuguese, German, Japanese, French, Polish and Korean.
 - The Terms of Service are shown on first launch and must be accepted to use the app.
 </description>
-    <releaseNotes>- New Start minimized setting: Autrix opens minimized and your hotkeys work right away. With the system tray on, it opens in the tray
+    <releaseNotes>- Version 1.1.1. Autrix can click over 1000 times a second, but its version number was still counting 1.0.9, 1.0.10, 1.0.11. We taught it to count
+- Nothing else changed: same clicks, same speed, and the Start minimized setting from 1.0.11 is still there
 
 Full changelog: https://tapatch.com/tools/autrix/</releaseNotes>
   </metadata>
