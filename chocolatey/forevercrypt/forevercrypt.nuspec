@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
     <id>forevercrypt</id>
-    <version>1.0.7</version>
+    <version>1.0.8</version>
     <packageSourceUrl>https://github.com/tapatchUSA/packages/tree/main/chocolatey/forevercrypt</packageSourceUrl>
     <owners>TAPATCH</owners>
     <title>ForeverCrypt</title>
@@ -13,18 +13,21 @@
     <licenseUrl>https://tapatch.com/terms/software/</licenseUrl>
     <requireLicenseAcceptance>false</requireLicenseAcceptance>
     <tags>encryption encrypted-messaging post-quantum ml-kem chat privacy freeware windows</tags>
-    <summary>Post-quantum (ML-KEM-768) encrypted messages for any chat app: swap public keys once, then paste short encrypted codes anywhere.</summary>
+    <summary>Post-quantum (ML-KEM-768) encrypted, signed messages, pictures and GIFs for any chat app: swap public keys once, then paste short encrypted codes anywhere.</summary>
     <description>**License: proprietary freeware.** ForeverCrypt is free for personal, non-commercial use only. Any business, organizational or client use (companies, sole traders, non-profits, and agencies or contractors working for clients) needs a separate commercial license from TAPATCH before use. Full terms: https://tapatch.com/terms/software/
 
-ForeverCrypt turns any chat box into an encrypted one. You and a friend swap public keys once, then lock each message to each other and paste the short FC1.… code wherever you already talk. Only the private key on each PC can open a message — not the app, not Discord, not someone who merely downloaded ForeverCrypt. Under the hood it uses ML-KEM-768 (NIST FIPS 203, post-quantum) to exchange a one-time secret to the recipient's key, then seals the text with XChaCha20-Poly1305. Your keypair is generated locally, the private half never leaves your machine, and a built-in Walkthrough explains the whole idea in plain language. 100% offline.
+ForeverCrypt turns any chat box into an encrypted one. You and a friend swap public keys once, then lock each message to each other and paste the short FC2.… code wherever you already talk. Only the private key on each PC can open a message — not the app, not Discord, not someone who merely downloaded ForeverCrypt. Every message is signed too, so you can tell it really came from your friend, and pictures and GIFs go the same way. Under the hood it uses ML-KEM-768 (NIST FIPS 203, post-quantum) to exchange a one-time secret to the recipient's key, seals the message with XChaCha20-Poly1305 and signs it with Ed25519. Your keypair is generated locally and saved locked to your Windows account; the private half never leaves your machine. A built-in Walkthrough explains the whole idea in plain language. 100% offline.
 
 ## Features
 - **Swap keys, not secrets** - You each share a public key (a padlock) once — safe to post anywhere. Messages lock to your friend's padlock and only their private key opens them, so sending a key over Discord gives nothing away.
-- **Works in any app** - Type a message, hit Send, and it becomes one short FC1.… code. Paste it into Discord, iMessage, email, a forum — anywhere you already chat. Paste a code back to read it, laid out like a conversation.
+- **Works in any app** - Type a message, hit Send, and it becomes one short FC2.… code. Paste it into Discord, iMessage, email, a forum — anywhere you already chat. Paste a code back to read it, laid out like a conversation.
+- **Signed, so you know it's them** - Every message carries the sender's signature. ForeverCrypt checks it against your friend's saved key: ✓ Signed by your friend means it really came from them and nobody changed it. A red warning means don't trust it.
+- **Pictures and GIFs** - Send a photo or an animated GIF the same way: it's locked into a small .fcrypt file you paste into the chat, and only your friend can open it. Hidden details, like where a photo was taken, are removed first.
 - **Quantum-resistant** - ML-KEM-768 (NIST FIPS 203) exchanges a one-time secret; XChaCha20-Poly1305 seals the words. Designed to stay unreadable even against a future quantum computer.
 - **Your key, always random** - Each install generates its own keypair from the OS secure RNG, and a Randomize button makes a fresh one anytime. Two copies on one PC get two different identities — never a shared fingerprint.
+- **Key file locked to you** - Your private key is saved locked to your Windows account. Copied to another PC or read by another Windows user, the file is useless.
 - **The app being public is fine** - Security doesn't depend on the program being secret — everyone has the same ForeverCrypt. The only secret is your private key, and it never leaves your PC.
-- **Plain-language walkthrough** - A built-in 7-step guide explains public vs. private keys, why Discord can't reverse a code, and how to check it's really your friend — no crypto background needed.
+- **Plain-language walkthrough** - A built-in 8-step guide explains public vs. private keys, why Discord can't reverse a code, and how signatures show a message really came from your friend — no crypto background needed.
 - **100% offline** - No accounts, no servers, no telemetry. ForeverCrypt never connects to anything — it just turns text into codes and back, right on your machine.
 
 ## Notes
@@ -33,9 +36,13 @@ ForeverCrypt turns any chat box into an encrypted one. You and a friend swap pub
 - Available in 10 languages: English, Chinese (Simplified), Russian, Spanish, Portuguese, German, Japanese, French, Polish and Korean.
 - The Terms of Service are shown on first launch and must be accepted to use the app.
 </description>
-    <releaseNotes>- Same font and text sizes as the other TAPATCH apps, so most text is a little bigger
-- New UI size in 🎨 → Size and window: text, buttons and panels get bigger or smaller together (60–200%). Ctrl + and Ctrl − work too, Ctrl 0 goes back to 100%
-- The window opens where you left it, on the same screen and at the same size. Or pick Full screen under When the window opens
+    <releaseNotes>- Every message is now signed. ✓ Signed by your friend means it really came from them and nobody changed it; a red warning means don't trust it
+- Send pictures and GIFs: press Picture, then paste the locked file into your chat. Your friend drops it on ForeverCrypt to see it, and GIFs play
+- Hidden details in photos, like where they were taken, are removed before they're locked
+- Your private key file is now locked to your Windows account: copied to another PC or another user, it's useless. Your key is upgraded the first time 1.0.8 starts, and your friends keep the one they have
+- Codes now start with FC2. Friends still on 1.0.7 can keep chatting: you send them the old FC1 codes until they update
+- A code that was locked more than an hour ago says when it was sent, and opening the same message twice is caught
+- Fixed: the line under a message sat next to it instead of under it
 
 Full changelog: https://tapatch.com/tools/forevercrypt/</releaseNotes>
   </metadata>
