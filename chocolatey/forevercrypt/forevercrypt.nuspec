@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
     <id>forevercrypt</id>
-    <version>1.0.8</version>
+    <version>1.0.9</version>
     <packageSourceUrl>https://github.com/tapatchUSA/packages/tree/main/chocolatey/forevercrypt</packageSourceUrl>
     <owners>TAPATCH</owners>
     <title>ForeverCrypt</title>
@@ -36,13 +36,14 @@ ForeverCrypt turns any chat box into an encrypted one. You and a friend swap pub
 - Available in 10 languages: English, Chinese (Simplified), Russian, Spanish, Portuguese, German, Japanese, French, Polish and Korean.
 - The Terms of Service are shown on first launch and must be accepted to use the app.
 </description>
-    <releaseNotes>- Every message is now signed. ✓ Signed by your friend means it really came from them and nobody changed it; a red warning means don't trust it
-- Send pictures and GIFs: press Picture, then paste the locked file into your chat. Your friend drops it on ForeverCrypt to see it, and GIFs play
-- Hidden details in photos, like where they were taken, are removed before they're locked
-- Your private key file is now locked to your Windows account: copied to another PC or another user, it's useless. Your key is upgraded the first time 1.0.8 starts, and your friends keep the one they have
-- Codes now start with FC2. Friends still on 1.0.7 can keep chatting: you send them the old FC1 codes until they update
-- A code that was locked more than an hour ago says when it was sent, and opening the same message twice is caught
-- Fixed: the line under a message sat next to it instead of under it
+    <releaseNotes>- Photos lose everything hidden, including videos some phones attach to the end of a photo
+- Turned photos aren't re-saved, so they keep full quality and color
+- Received pictures can only be saved as the picture type they really are
+- Huge or broken pictures are refused instead of crashing the app
+- Preview before sending a picture
+- Small windows keep the message box in view
+- Safer key file updates
+- A clearer warning on "Randomize my key"
 
 Full changelog: https://tapatch.com/tools/forevercrypt/</releaseNotes>
   </metadata>

@@ -1,5 +1,5 @@
 {
-    "version": "1.0.8",
+    "version": "1.0.9",
     "description": "Post-quantum (ML-KEM-768) encrypted, signed messages, pictures and GIFs for any chat app: swap public keys once, then paste short encrypted codes anywhere.",
     "homepage": "https://tapatch.com/tools/forevercrypt/",
     "license": {
@@ -12,8 +12,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://tapatch.com/downloads/ForeverCrypt-Setup-1.0.8.exe#/dl.7z",
-            "hash": "f5a4bbb4b46655c1ce84d2944e50fe35c75345ad66837191807b80ccf6a1467e"
+            "url": "https://tapatch.com/downloads/ForeverCrypt-Setup-1.0.9.exe#/dl.7z",
+            "hash": "5b4ca74c0da823fcbb26709ab7c9453a5035dc1af8d77336ff1af9701726e858"
         }
     },
     "pre_install": "Remove-Item \"$dir\\`$PLUGINSDIR\" -Recurse -Force -ErrorAction SilentlyContinue",
