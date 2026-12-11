@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
     <id>tahub</id>
-    <version>1.0.8</version>
+    <version>1.0.9</version>
     <packageSourceUrl>https://github.com/tapatchUSA/packages/tree/main/chocolatey/tahub</packageSourceUrl>
     <owners>TAPATCH</owners>
     <title>TA Hub</title>
@@ -32,8 +32,8 @@ TA Hub lists every TAPATCH tool with its screenshots, videos, release notes and 
 - Available in 10 languages: English, Chinese (Simplified), Russian, Spanish, Portuguese, German, Japanese, French, Polish and Korean.
 - The Terms of Service are shown on first launch and must be accepted to use the app.
 </description>
-    <releaseNotes>- New News page: every TAPATCH app release, video and site update, newest first, the same as on the website
-- The News button in the sidebar shows how many posts are new since you last looked
+    <releaseNotes>- Like and dislike buttons on every post on the News page, the same as on the website. The counts are public
+- One vote per person per post; press your vote again to take it back
 
 Full changelog: https://tapatch.com/tools/tahub/</releaseNotes>
   </metadata>
